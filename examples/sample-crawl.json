@@ -1,0 +1,38 @@
+{
+  "site": "https://www.example.com",
+  "robots_txt": "User-agent: *\nDisallow: /cart/\nDisallow: /search\nSitemap: https://www.example.com/sitemap.xml\n",
+  "sitemap": [
+    "https://www.example.com/",
+    "https://www.example.com/services/",
+    "https://www.example.com/services/roof-repair/",
+    "https://www.example.com/blog/how-to-choose-a-contractor/",
+    "https://www.example.com/old-page/",
+    "https://www.example.com/cart/",
+    "https://www.example.com/locations/springfield/"
+  ],
+  "pages": [
+    {"url": "https://www.example.com/", "status": 200, "title": "Example Co | Home Services in Springfield",
+     "meta_description": "Example Co provides reference home services in Springfield. This is sample data for the SEO audit toolkit demo.",
+     "h1": ["Home services in Springfield"], "canonical": "https://www.example.com/", "noindex": false},
+    {"url": "https://www.example.com/services/", "status": 200, "title": "Services | Example Co",
+     "meta_description": "Browse the full list of sample services offered by Example Co. Placeholder copy used for testing.",
+     "h1": ["Our services"], "canonical": "https://www.example.com/services/", "noindex": false},
+    {"url": "https://www.example.com/services/roof-repair/", "status": 200, "title": "Services | Example Co",
+     "meta_description": "", "h1": ["Roof repair", "Request a quote"],
+     "canonical": "https://www.example.com/services/roof-repair/", "noindex": false},
+    {"url": "https://www.example.com/blog/how-to-choose-a-contractor/", "status": 200,
+     "title": "How to Choose a Contractor: A Practical Checklist for Homeowners in Any City",
+     "meta_description": "A sample article used to demonstrate canonical checks.", "h1": ["How to choose a contractor"],
+     "canonical": "https://www.example.com/blog/choose-a-contractor/", "noindex": false},
+    {"url": "https://www.example.com/blog/choose-a-contractor/", "status": 301, "title": "", "meta_description": "",
+     "h1": [], "canonical": null, "noindex": false},
+    {"url": "https://www.example.com/old-page/", "status": 404, "title": "", "meta_description": "",
+     "h1": [], "canonical": null, "noindex": false},
+    {"url": "https://www.example.com/thank-you/", "status": 200, "title": "Thank you | Example Co",
+     "meta_description": "Thanks for contacting Example Co. This sample page is intentionally excluded from search.",
+     "h1": ["Thank you"], "canonical": "https://www.example.com/thank-you/", "noindex": true},
+    {"url": "https://www.example.com/about/", "status": 200, "title": "About Example Co | Sample Company",
+     "meta_description": "About page for the fictional Example Co used in this repository's audit examples and tests.",
+     "h1": ["About us"], "canonical": "https://www.example.com/about/", "noindex": false}
+  ]
+}
